@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<!-- saved from url=(0137)https://preview.ok.kimi.link/o2F2YnYxYXNtcGVpemt4bGNldDRtYWFlGmknlIAaGmKdsn8gjsHSu8IslORqeG9-S1ryALcf2l2vWuubOg/hector_escobar_cv_en.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Héctor Escobar - Senior Backend Engineer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: #ffffff;
+            font-size: 10px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #3498db;
+        }
+        
+        .name {
+            font-size: 32px;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+        
+        .title {
+            font-size: 18px;
+            color: #3498db;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+        
+        .contact-info {
+            font-size: 14px;
+            color: #7f8c8d;
+            line-height: 1.8;
+        }
+        
+        .contact-info a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        
+        .section {
+            margin-bottom: 25px;
+        }
+        
+        .section-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 12px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #ecf0f1;
+        }
+        
+        .summary {
+            font-size: 14px;
+            line-height: 1.7;
+            color: #34495e;
+            text-align: justify;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            font-size: 14px;
+        }
+        
+        .skill-category {
+            background: #f8f9fa;
+            padding: 12px;
+            border-radius: 6px;
+            border-left: 3px solid #3498db;
+        }
+        
+        .skill-category strong {
+            display: block;
+            color: #2c3e50;
+            margin-bottom: 5px;
+            font-size: 13px;
+        }
+        
+        .skill-category span {
+            color: #7f8c8d;
+            font-size: 12px;
+        }
+        
+        .experience-item {
+            margin-bottom: 20px;
+            padding-left: 15px;
+            border-left: 2px solid #ecf0f1;
+        }
+        
+        .job-title {
+            font-size: 15px;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 4px;
+        }
+        
+        .company {
+            font-size: 13px;
+            color: #3498db;
+            font-weight: 500;
+            margin-bottom: 4px;
+        }
+        
+        .period {
+            font-size: 12px;
+            color: #7f8c8d;
+            margin-bottom: 8px;
+        }
+        
+        .achievements {
+            font-size: 13px;
+            color: #34495e;
+            line-height: 1.6;
+        }
+        
+        .achievements ul {
+            padding-left: 15px;
+            margin-top: 5px;
+        }
+        
+        .achievements li {
+            margin-bottom: 3px;
+        }
+        
+        .highlight {
+            background: #e8f4fd;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-weight: 500;
+        }
+        
+        .education-item {
+            font-size: 13px;
+            margin-bottom: 10px;
+        }
+        
+        .education-title {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+        
+        .education-institution {
+            color: #3498db;
+            font-weight: 500;
+        }
+        
+        .education-date {
+            color: #7f8c8d;
+            font-size: 12px;
+        }
+        
+        @media (max-width: 600px) {
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .container {
+                padding: 20px 15px;
+            }
+            
+            .name {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="name">HÉCTOR ESCOBAR</h1>
+            <p class="title">Senior Backend Engineer | Python · FastAPI · Cloud</p>
+            <div class="contact-info">
+                📍 Palma de Mallorca, Spain | 
+                📧 <a href="mailto:hector.escobarr.89@gmail.com">hector.escobarr.89@gmail.com</a> | 
+                📱 +34 652 877 106<br>
+                🔗 <a href="https://linkedin.com/in/hectorescobar11">linkedin.com/in/hectorescobar11</a> | 
+                🔗 <a href="https://github.com/TuliEscobar">github.com/TuliEscobar</a>
+            </div>
+        </header>
+
+        <section class="section">
+            <h2 class="section-title">PROFESSIONAL SUMMARY</h2>
+            <p class="summary">
+                Backend Engineer with <span class="highlight">7+ years of Python experience</span> and strong background in critical high-availability systems. Combined over a decade in air navigation (managing systems with 99.9% uptime) with modern backend development, applying this precision and reliability mindset to building <span class="highlight">scalable systems and microservices architectures</span>. Specialized in Django to FastAPI migrations, payment integrations (Stripe), and GCP deployments. Passionate about modernizing codebases and optimizing high-traffic systems.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">TECHNICAL SKILLS</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <strong>Backend &amp; Frameworks</strong>
+                    <span>Python (FastAPI, Django, DRF), RESTful APIs, Microservices</span>
+                </div>
+                <div class="skill-category">
+                    <strong>Cloud &amp; DevOps</strong>
+                    <span>Google Cloud (Cloud Functions, Cloud Run, Vertex AI), Docker, Kubernetes</span>
+                </div>
+                <div class="skill-category">
+                    <strong>Databases</strong>
+                    <span>PostgreSQL, SQL Optimization, Redis, Messaging (Kafka, RabbitMQ)</span>
+                </div>
+                <div class="skill-category">
+                    <strong>Integrations &amp; Payments</strong>
+                    <span>Stripe API &amp; Webhooks, API Gateway, Third-party Integrations</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">RELEVANT EXPERIENCE</h2>
+            
+            <div class="experience-item">
+                <h3 class="job-title">Technical Lead &amp; Backend Developer</h3>
+                <p class="company">Cognitis Software House</p>
+                <p class="period">May 2025 – Present | Remote</p>
+                <div class="achievements">
+                    <ul>
+                        <li>Leading backend development in <span class="highlight">Python/FastAPI</span> for European clients, managing migration from monolithic to microservices architectures</li>
+                        <li>Act as bridge between business requirements and technical teams, translating needs into clear technical specifications</li>
+                        <li>Implemented <span class="highlight">checkout and payment solutions</span> with Stripe, handling webhooks for asynchronous confirmations</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="experience-item">
+                <h3 class="job-title">Senior Backend Developer (Freelance)</h3>
+                <p class="company">Independent Projects</p>
+                <p class="period">January 2022 – Present | Remote</p>
+                <div class="achievements">
+                    <strong>AI Food Order Assistant:</strong>
+                    <ul>
+                        <li>Developed conversational assistant using <span class="highlight">Vertex AI and Cloud Functions</span> on GCP</li>
+                        <li>Implemented complete payment flow with Stripe API, handling webhooks for asynchronous confirmations</li>
+                        <li>Designed serverless architecture connecting multiple services (Google Sheets, Maps, AI)</li>
+                    </ul>
+                    <strong>Running Performance Model:</strong>
+                    <ul>
+                        <li>Integrated Strava API for training data collection</li>
+                        <li>Built AI model for performance analysis using user data</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="experience-item">
+                <h3 class="job-title">Backend Developer</h3>
+                <p class="company">Nabla Sistemas</p>
+                <p class="period">June 2022 – November 2022 | Remote</p>
+                <div class="achievements">
+                    <ul>
+                        <li>Developed <span class="highlight">REST APIs with Django REST Framework</span>, direct experience in monolithic architecture management</li>
+                        <li>Implemented containerization with Docker to standardize development environments</li>
+                        <li>Optimized SQL queries and APIs, improving response speed by 40%</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="experience-item">
+                <h3 class="job-title">Critical Systems Supervisor</h3>
+                <p class="company">EANA (Argentine Air Navigation Agency)</p>
+                <p class="period">2011 – 2023</p>
+                <div class="achievements">
+                    <ul>
+                        <li>Managed critical systems with <span class="highlight">99.9% uptime requirement</span> - experience directly applicable to checkout systems</li>
+                        <li>Led teams in high-pressure scenarios, ensuring compliance with international standards (ICAO)</li>
+                        <li>Automated flight data processes with Python, reducing manual errors by 85%</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">EDUCATION &amp; CERTIFICATIONS</h2>
+            <div class="education-item">
+                <div class="education-title">Google Project Management Professional Certificate</div>
+                <div class="education-institution">Coursera</div>
+                <div class="education-date">2025</div>
+            </div>
+            <div class="education-item">
+                <div class="education-title">Google Cybersecurity Professional Certificate</div>
+                <div class="education-institution">Coursera</div>
+                <div class="education-date">In Progress</div>
+            </div>
+            <div class="education-item">
+                <div class="education-title">Software Development Bootcamp - Python Full Stack</div>
+                <div class="education-institution">Informatorio Chaco</div>
+                <div class="education-date">2021-2022</div>
+            </div>
+            <div class="education-item">
+                <div class="education-title">Air Traffic Controller License</div>
+                <div class="education-institution">CIPE Ezeiza</div>
+                <div class="education-date">2011</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">ADDITIONAL INFORMATION</h2>
+            <div class="achievements">
+                <ul>
+                    <li><strong>Languages:</strong> Spanish (Native), English (C1/Advanced)</li>
+                    <li><strong>Availability:</strong> Remote from Spain (based in Palma de Mallorca)</li>
+                    <li><strong>Interests:</strong> Microservices architectures, payment system integration, performance optimization</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+
+</body></html>
